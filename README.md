@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi 👋, I'm Utkarsh, a B.Tech CSE student from Lucknow who builds responsive websites and web apps with React and Node.js.
 
 # 💫 About Me:
 🔭 I'm currently working on websites and online menus for local restaurants and small businesses<br>👯 I'm looking to collaborate on React and Node.js web projects and startup ideas<br>🤝 I'm looking for help with backend architecture, MongoDB design and deploying full-stack apps<br>🌱 I'm currently learning Next.js, advanced React and building REST APIs with Express and MongoDB<br>💬 Ask me about React.js, JavaScript, building business websites and getting started in web development<br>⚡ Fun fact: I turn real local business problems into working websites
